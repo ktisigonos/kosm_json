@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .kosm = .{
-            .url = "git+https://git.nnstdios.com/ktisigonos/kosm?ref=master#2c9cd325d6caa18a2eeebffdced5c3f309bad4da",
-            .hash = "kosm-0.0.0-YCShslEpDACCVyYhyc1qrMEGijrZelH5XPFEj20z_fAb",
+            .url = "git+https://git.nnstdios.com/ktisigonos/kosm?ref=master#7cac78ff369e4b85f732290cd4b415e35596c813",
+            .hash = "kosm-0.0.0-YCShsjJhGwChJLifPnNgdKvF6BvskAvM98V1N3cjOqMF",
         },
         .tree_sitter_json = .{
             .url = "git+https://github.com/tree-sitter/tree-sitter-json?ref=v0.24.8#ee35a6ebefcef0c5c416c0d1ccec7370cfca5a24",
